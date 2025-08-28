@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins";
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+header {
+  width: 90vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20em;
+  padding: 2em 0;
+  position: absolute;
+  top: 0;
+  left: 5%;
+}
+
+.left-side-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  flex-wrap: wrap;
+}
+.left-side-header a {
+  color: #1cb2a8;
+  font-size: 2em;
+  text-wrap: nowrap;
+}
+
+.right-side-header {
+  flex: 1;
+}
+
+.right-side-header ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.right-side-header ul li {
+  list-style-type: none;
+}
+a,
+.des span {
+  text-decoration: none;
+  transition: 0.2s ease;
+  color: white;
+  font-weight: 500;
+}
+.right-side-header ul li a:hover {
+  color: #1cb2a8;
+  border-bottom: 1px solid #1cb2a8;
+}
+.hero-section {
+  background-color: black;
+  height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 5em 6em;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+.hero-section .profile-img img {
+  width: 400px;
+  height: 500px;
+  border-radius: 20px;
+  box-shadow: 12px 20px 40px rgb(28, 178, 168);
+}
+.hero-section h2 {
+  font-size: 1.5em;
+  font-weight: 500;
+  line-height: 2rem;
+  color: white;
+}
+.hero-section h1 {
+  font-size: 4em;
+  color: white;
+  line-height: 3em;
+}
+.hero-section h1 span::before {
+  content: "";
+  position: absolute;
+  top: 54%;
+  transform: translateY(-50%);
+  width: 100px;
+  height: 4px;
+  background-color: #1cb2a8;
+  border-radius: 2px;
+}
+.theme-color {
+  color: #1cb2a8;
+}
